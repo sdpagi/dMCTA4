@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this architecture, please cite it as below."
+title: "dMCTA: tree-routed readout over a shared convolutional encoder"
+authors:
+  - family-names: Shen
+    given-names: Depei
+date-released: "2026-12-19"
+license: "Apache-2.0"
+type: software
+keywords:
+  - long context
+  - retrieval
+  - tree attention
+  - mixture-of-block-attention
+  - infinite context
+abstract: >-
+  A 150M-parameter model that answers a fact lookup over an 8-million-token
+  document. One embedding table, one convolutional encoder, one output head.
+  The encoder runs once over the document and is served as K/V; each query
+  token routes to its own top-k blocks over a soft bias, and a tree over block
+  summaries provides the coarse path. Trained on documents of at most 512
+  blocks, measured working at 16384 blocks (32x), with peak memory flat at
+  2.2 GB from 1M to 8M tokens.
